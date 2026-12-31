@@ -1,0 +1,1629 @@
+{
+	"folders": {
+		"ate": {
+			"title": "Ate",
+			"layout": "grid"
+		},
+		"books": {
+			"title": "Books",
+			"layout": "list",
+			"pictures": true
+		},
+		"diary": {
+			"title": "Diary",
+			"layout": "month"
+		},
+		"dreams": {
+			"title": "Dreams",
+			"layout": "timeline"
+		},
+		"long-ones": {
+			"title": "Long ones",
+			"layout": "list"
+		},
+		"niigata": {
+			"title": "Niigata",
+			"layout": "map"
+		},
+		"thoughts": {
+			"title": "Thoughts",
+			"layout": "board"
+		}
+	},
+	"notes": {
+		"a-man-surfing-in-december": {
+			"title": "A man surfing in December",
+			"kind": "photo",
+			"pictures": [
+				{
+					"file": "a-man-surfing-in-december",
+					"alt": "A man in a wetsuit surfing a wave on a narrow, fast river, with others waiting on the bank.",
+					"width": 1200,
+					"height": 1600
+				}
+			]
+		},
+		"books-for-the-train": {
+			"title": "Books for the train",
+			"kind": "article"
+		},
+		"everyone-on-the-bridge": {
+			"title": "Everyone on the bridge",
+			"kind": "photo",
+			"pictures": [
+				{
+					"file": "everyone-on-the-bridge",
+					"alt": "People in silhouette all along a bridge over a river, against an orange sunset.",
+					"width": 1200,
+					"height": 1600
+				}
+			]
+		},
+		"from-the-top-of-a-building": {
+			"title": "From the top of a building",
+			"kind": "photo",
+			"pictures": [
+				{
+					"file": "from-the-top-of-a-building",
+					"alt": "A city that runs to the horizon, seen from high up, under an orange sky.",
+					"width": 1600,
+					"height": 1200
+				}
+			]
+		},
+		"missing": {
+			"title": "Missing",
+			"kind": "sketch",
+			"pictures": [
+				{
+					"file": "missing",
+					"alt": "A drawing of a mitten with the words: missing, left hand, grey, some wool, answers to nothing.",
+					"width": 1550,
+					"height": 1072
+				}
+			]
+		},
+		"things-to-ask-the-ink-people": {
+			"title": "Things to ask the ink people",
+			"kind": "voice",
+			"sound": {
+				"seconds": 17,
+				"peaks": [
+					0.04,
+					1.0,
+					0.97,
+					0.74,
+					0.99,
+					1.0,
+					0.04,
+					0.71,
+					0.97,
+					0.5,
+					0.91,
+					0.63,
+					0.04,
+					0.04,
+					0.49,
+					0.93,
+					0.97,
+					0.96,
+					1.0,
+					0.94,
+					0.91,
+					0.95,
+					0.95,
+					1.0,
+					0.94,
+					0.37,
+					0.04,
+					0.89,
+					0.99,
+					0.9,
+					0.61,
+					0.6,
+					0.96,
+					0.96,
+					0.96,
+					0.04,
+					0.04,
+					0.04,
+					0.63,
+					0.74,
+					0.96,
+					0.96,
+					1.0,
+					0.04,
+					0.3,
+					0.96,
+					0.49,
+					0.67,
+					0.81,
+					0.35,
+					0.04,
+					0.04,
+					0.61,
+					0.88,
+					0.57,
+					0.58
+				]
+			}
+		},
+		"call-m-about-her-knee-about-new": {
+			"title": "call M. about her knee / about new year / not about the tickets",
+			"kind": "memo"
+		},
+		"wifi-upstairs-is-the-one-with-the": {
+			"title": "wifi upstairs is the one with the 5, password is on the fridge under the horses",
+			"kind": "memo"
+		},
+		"beef-in-a-row": {
+			"title": "Beef, in a row",
+			"kind": "photo",
+			"folder": "ate",
+			"pictures": [
+				{
+					"file": "beef-in-a-row",
+					"alt": "Slices of beef in a neat row beside grilled vegetables.",
+					"width": 1200,
+					"height": 1600
+				}
+			]
+		},
+		"one-mackerel": {
+			"title": "One mackerel",
+			"kind": "photo",
+			"folder": "ate",
+			"pictures": [
+				{
+					"file": "one-mackerel",
+					"alt": "One piece of mackerel sushi on a large white plate.",
+					"width": 1200,
+					"height": 1600
+				}
+			]
+		},
+		"a-whole-tomato": {
+			"title": "A whole tomato",
+			"kind": "photo",
+			"folder": "ate",
+			"pictures": [
+				{
+					"file": "a-whole-tomato",
+					"alt": "One peeled tomato on a small salad.",
+					"width": 1600,
+					"height": 1200
+				}
+			]
+		},
+		"tuna-a-lot-of-it": {
+			"title": "Tuna, a lot of it",
+			"kind": "photo",
+			"folder": "ate",
+			"pictures": [
+				{
+					"file": "tuna-a-lot-of-it",
+					"alt": "A platter covered in slices of raw tuna.",
+					"width": 1200,
+					"height": 1600
+				}
+			]
+		},
+		"okonomiyaki-moving": {
+			"title": "Okonomiyaki, moving",
+			"kind": "photo",
+			"folder": "ate",
+			"pictures": [
+				{
+					"file": "okonomiyaki-moving",
+					"alt": "Two okonomiyaki on a hot plate, one under pink bonito flakes.",
+					"width": 1600,
+					"height": 1200
+				}
+			]
+		},
+		"okonomiyaki-still": {
+			"title": "Okonomiyaki, still",
+			"kind": "photo",
+			"folder": "ate",
+			"pictures": [
+				{
+					"file": "okonomiyaki-still",
+					"alt": "An okonomiyaki on a steel hot plate, under brown bonito flakes.",
+					"width": 1200,
+					"height": 1600
+				}
+			]
+		},
+		"sausage-sun": {
+			"title": "Sausage, sun",
+			"kind": "photo",
+			"folder": "ate",
+			"pictures": [
+				{
+					"file": "sausage-sun",
+					"alt": "A sausage in a roll, held up in low sunlight.",
+					"width": 1200,
+					"height": 1600
+				}
+			]
+		},
+		"clams-mostly-shells": {
+			"title": "Clams, mostly shells",
+			"kind": "photo",
+			"folder": "ate",
+			"pictures": [
+				{
+					"file": "clams-mostly-shells",
+					"alt": "A bowl of red noodle soup covered in clams and bean sprouts.",
+					"width": 1200,
+					"height": 1600
+				}
+			]
+		},
+		"schnitzel": {
+			"title": "Schnitzel",
+			"kind": "photo",
+			"folder": "ate",
+			"pictures": [
+				{
+					"file": "schnitzel",
+					"alt": "Schnitzel with a slice of lemon and a mound of potato salad.",
+					"width": 1200,
+					"height": 1600
+				}
+			]
+		},
+		"airport-sausages": {
+			"title": "Airport sausages",
+			"kind": "photo",
+			"folder": "ate",
+			"pictures": [
+				{
+					"file": "airport-sausages",
+					"alt": "Three sausages with sauerkraut, roast potatoes and mustard.",
+					"width": 1600,
+					"height": 1200
+				}
+			]
+		},
+		"egg-rolled-in-rice": {
+			"title": "Egg, rolled in rice",
+			"kind": "photo",
+			"folder": "ate",
+			"pictures": [
+				{
+					"file": "egg-rolled-in-rice",
+					"alt": "Slices of rice rolled in seaweed around a big square of egg.",
+					"width": 1600,
+					"height": 1200
+				}
+			]
+		},
+		"tartare": {
+			"title": "Tartare",
+			"kind": "photo",
+			"folder": "ate",
+			"pictures": [
+				{
+					"file": "tartare",
+					"alt": "Beef tartare with an egg yolk in the middle, on salad leaves.",
+					"width": 1200,
+					"height": 1600
+				}
+			]
+		},
+		"fish-christmas": {
+			"title": "Fish, Christmas",
+			"kind": "photo",
+			"folder": "ate",
+			"pictures": [
+				{
+					"file": "fish-christmas",
+					"alt": "A fillet of fish, skin up, with ribbons of carrot.",
+					"width": 1200,
+					"height": 1600
+				}
+			]
+		},
+		"steak-home": {
+			"title": "Steak, home",
+			"kind": "photo",
+			"folder": "ate",
+			"pictures": [
+				{
+					"file": "steak-home",
+					"alt": "A steak on a white plate.",
+					"width": 1200,
+					"height": 1600
+				}
+			]
+		},
+		"cream-pasta": {
+			"title": "Cream pasta",
+			"kind": "photo",
+			"folder": "ate",
+			"pictures": [
+				{
+					"file": "cream-pasta",
+					"alt": "Cream pasta with bread and a pile of dark mushrooms.",
+					"width": 1200,
+					"height": 1600
+				}
+			]
+		},
+		"olive-bread-sandwich": {
+			"title": "Olive bread sandwich",
+			"kind": "photo",
+			"folder": "ate",
+			"pictures": [
+				{
+					"file": "olive-bread-sandwich",
+					"alt": "A round olive bread sandwich with tomatoes and spinach.",
+					"width": 1200,
+					"height": 1600
+				}
+			]
+		},
+		"fried-everything": {
+			"title": "Fried everything",
+			"kind": "photo",
+			"folder": "ate",
+			"pictures": [
+				{
+					"file": "fried-everything",
+					"alt": "A tall pile of fried food with a slice of pumpkin on top.",
+					"width": 1200,
+					"height": 1600
+				}
+			]
+		},
+		"ham-butter-too-much-rocket": {
+			"title": "Ham, butter, too much rocket",
+			"kind": "photo",
+			"folder": "ate",
+			"pictures": [
+				{
+					"file": "ham-butter-too-much-rocket",
+					"alt": "A baguette with ham and cheese, and rocket falling out of it.",
+					"width": 1200,
+					"height": 1600
+				}
+			]
+		},
+		"short-ribs": {
+			"title": "Short ribs",
+			"kind": "photo",
+			"folder": "ate",
+			"pictures": [
+				{
+					"file": "short-ribs",
+					"alt": "Braised short ribs in a red sauce, beside a row of round green things.",
+					"width": 1600,
+					"height": 1200
+				}
+			]
+		},
+		"burger-somebody-elses-eggs": {
+			"title": "Burger, somebody else’s eggs",
+			"kind": "photo",
+			"folder": "ate",
+			"pictures": [
+				{
+					"file": "burger-somebody-elses-eggs",
+					"alt": "A burger and chips, with a plate of scrambled eggs and sausage behind it.",
+					"width": 1600,
+					"height": 1200
+				}
+			]
+		},
+		"moby-dick": {
+			"title": "Moby-Dick",
+			"kind": "link",
+			"folder": "books",
+			"link": {
+				"url": "https://www.gutenberg.org/ebooks/2701",
+				"maker": "Herman Melville",
+				"published": "1851",
+				"site": "Project Gutenberg"
+			},
+			"pictures": [
+				{
+					"file": "moby-dick",
+					"alt": "The title page of Moby-Dick.",
+					"width": 840,
+					"height": 1380
+				}
+			]
+		},
+		"three-men-in-a-boat": {
+			"title": "Three Men in a Boat",
+			"kind": "link",
+			"folder": "books",
+			"link": {
+				"url": "https://www.gutenberg.org/ebooks/308",
+				"maker": "Jerome K. Jerome",
+				"published": "1889",
+				"site": "Project Gutenberg"
+			},
+			"pictures": [
+				{
+					"file": "three-men-in-a-boat",
+					"alt": "The cover of Three Men in a Boat.",
+					"width": 900,
+					"height": 1380
+				}
+			]
+		},
+		"through-the-looking-glass": {
+			"title": "Through the Looking-Glass",
+			"kind": "link",
+			"folder": "books",
+			"link": {
+				"url": "https://www.gutenberg.org/ebooks/12",
+				"maker": "Lewis Carroll",
+				"published": "1871",
+				"site": "Project Gutenberg"
+			},
+			"pictures": [
+				{
+					"file": "through-the-looking-glass",
+					"alt": "The cover of Through the Looking-Glass.",
+					"width": 932,
+					"height": 1400
+				}
+			]
+		},
+		"frankenstein": {
+			"title": "Frankenstein",
+			"kind": "link",
+			"folder": "books",
+			"link": {
+				"url": "https://www.gutenberg.org/ebooks/84",
+				"maker": "Mary Shelley",
+				"published": "1818",
+				"site": "Project Gutenberg"
+			},
+			"pictures": [
+				{
+					"file": "frankenstein",
+					"alt": "The cover of Frankenstein.",
+					"width": 900,
+					"height": 1380
+				}
+			]
+		},
+		"walden": {
+			"title": "Walden",
+			"kind": "link",
+			"folder": "books",
+			"link": {
+				"url": "https://www.gutenberg.org/ebooks/205",
+				"maker": "Henry David Thoreau",
+				"published": "1854",
+				"site": "Project Gutenberg"
+			},
+			"pictures": [
+				{
+					"file": "walden",
+					"alt": "The cover of Walden.",
+					"width": 900,
+					"height": 1380
+				}
+			]
+		},
+		"kokoro": {
+			"title": "Kokoro",
+			"kind": "link",
+			"folder": "books",
+			"link": {
+				"url": "https://www.aozora.gr.jp/cards/000148/card773.html",
+				"maker": "Natsume Sōseki",
+				"published": "1914",
+				"site": "Aozora Bunko"
+			},
+			"pictures": [
+				{
+					"file": "kokoro",
+					"alt": "The cover of Kokoro.",
+					"width": 900,
+					"height": 1380
+				}
+			]
+		},
+		"i-am-a-cat": {
+			"title": "I Am a Cat",
+			"kind": "link",
+			"folder": "books",
+			"link": {
+				"url": "https://www.aozora.gr.jp/cards/000148/card789.html",
+				"maker": "Natsume Sōseki",
+				"published": "1905",
+				"site": "Aozora Bunko"
+			},
+			"pictures": [
+				{
+					"file": "i-am-a-cat",
+					"alt": "The cover of I Am a Cat, with a drawing of a cat.",
+					"width": 942,
+					"height": 1400
+				}
+			]
+		},
+		"dentist-he-says-i-grind-my-teeth": {
+			"title": "Dentist. He says I grind my teeth. I said since when and he said how would he know.",
+			"kind": "memo",
+			"folder": "diary",
+			"date": "2026-11-03"
+		},
+		"the-lamp-in-the-hall-works-again": {
+			"title": "The lamp in the hall works again. I did nothing to it.",
+			"kind": "memo",
+			"folder": "diary",
+			"date": "2026-11-06"
+		},
+		"paper-delivery-came-to-the-wrong-floor": {
+			"title": "Paper delivery came to the wrong floor. Four of us carried 300 kg up one flight and nobody made a joke until the end.",
+			"kind": "memo",
+			"folder": "diary",
+			"date": "2026-11-11"
+		},
+		"a-whole-saturday": {
+			"title": "A whole Saturday",
+			"kind": "article",
+			"folder": "diary",
+			"date": "2026-11-14"
+		},
+		"winter-coat-out-of-the-box-2": {
+			"title": "Winter coat out of the box. 2,000 of some currency in the pocket, not worth much, still felt rich.",
+			"kind": "memo",
+			"folder": "diary",
+			"date": "2026-11-19"
+		},
+		"the-big-press-was-down-all-day": {
+			"title": "The big press was down all day. You don’t notice how loud it is until you can hear the clock.",
+			"kind": "memo",
+			"folder": "diary",
+			"date": "2026-11-24"
+		},
+		"made-soup-too-much-soup": {
+			"title": "Made soup. Too much soup.",
+			"kind": "memo",
+			"folder": "diary",
+			"date": "2026-11-28"
+		},
+		"first-properly-cold-day-gloves": {
+			"title": "First properly cold day. Gloves.",
+			"kind": "memo",
+			"folder": "diary",
+			"date": "2026-12-01"
+		},
+		"client-wants-the-catalogue-whiter-sent-her": {
+			"title": "Client wants the catalogue “whiter”. Sent her three whites. She asked which one was the white one.",
+			"kind": "memo",
+			"folder": "diary",
+			"date": "2026-12-02"
+		},
+		"soup": {
+			"title": "Soup.",
+			"kind": "memo",
+			"folder": "diary",
+			"date": "2026-12-03"
+		},
+		"bought-the-tickets": {
+			"title": "Bought the tickets",
+			"kind": "article",
+			"folder": "diary",
+			"date": "2026-12-05"
+		},
+		"threw-the-soup-away-sorry-soup": {
+			"title": "Threw the soup away. Sorry, soup.",
+			"kind": "memo",
+			"folder": "diary",
+			"date": "2026-12-05"
+		},
+		"late-home-ate-crackers-standing-up": {
+			"title": "Late home. Ate crackers standing up.",
+			"kind": "memo",
+			"folder": "diary",
+			"date": "2026-12-07"
+		},
+		"the-new-trainee-holds-paper-up-to": {
+			"title": "The new trainee holds paper up to the light before she says anything about it. She’ll be good.",
+			"kind": "memo",
+			"folder": "diary",
+			"date": "2026-12-08"
+		},
+		"couldnt-sleep-so-i-read-the-instructions": {
+			"title": "Couldn’t sleep, so I read the instructions for the rice cooker. It has a cake setting. Six years I’ve had it.",
+			"kind": "memo",
+			"folder": "diary",
+			"date": "2026-12-10"
+		},
+		"cake-setting-no": {
+			"title": "Cake setting: no.",
+			"kind": "memo",
+			"folder": "diary",
+			"date": "2026-12-11"
+		},
+		"sunday-nothing": {
+			"title": "Sunday, nothing",
+			"kind": "article",
+			"folder": "diary",
+			"date": "2026-12-13"
+		},
+		"green-noodles": {
+			"title": "Green noodles",
+			"kind": "photo",
+			"folder": "diary",
+			"date": "2026-12-14",
+			"pictures": [
+				{
+					"file": "green-noodles",
+					"alt": "A bowl of dark green noodle soup with half a tomato in it.",
+					"width": 1200,
+					"height": 1600
+				}
+			]
+		},
+		"catalogue-approved-she-took-the-first-white": {
+			"title": "Catalogue approved. She took the first white.",
+			"kind": "memo",
+			"folder": "diary",
+			"date": "2026-12-16"
+		},
+		"m-called-we-talked-about-her-knee": {
+			"title": "M. called. We talked about her knee for forty minutes and I enjoyed it.",
+			"kind": "memo",
+			"folder": "diary",
+			"date": "2026-12-17"
+		},
+		"practised-saying-hello-in-japanese-to-the": {
+			"title": "Practised saying hello in Japanese to the kettle.",
+			"kind": "memo",
+			"folder": "diary",
+			"date": "2026-12-19"
+		},
+		"packed-unpacked-two-books-is-enough-took": {
+			"title": "Packed. Unpacked. Two books is enough. Took three.",
+			"kind": "memo",
+			"folder": "diary",
+			"date": "2026-12-20"
+		},
+		"last-job-of-the-year-went-out": {
+			"title": "Last job of the year went out. Swept the floor though someone else sweeps the floor.",
+			"kind": "memo",
+			"folder": "diary",
+			"date": "2026-12-22"
+		},
+		"bag-by-the-door-gloves-in-the": {
+			"title": "Bag by the door. Gloves in the bag, both of them, I checked.",
+			"kind": "memo",
+			"folder": "diary",
+			"date": "2026-12-24"
+		},
+		"arrived": {
+			"title": "Arrived",
+			"kind": "article",
+			"folder": "diary",
+			"date": "2026-12-25"
+		},
+		"i-can-hear-a-train-from-the": {
+			"title": "I can hear a train from the bed. I like this.",
+			"kind": "memo",
+			"folder": "diary",
+			"date": "2026-12-25"
+		},
+		"practice": {
+			"title": "Practice",
+			"kind": "photo",
+			"folder": "diary",
+			"date": "2026-12-26",
+			"pictures": [
+				{
+					"file": "practice",
+					"alt": "A handwritten New Year greeting: sin nen akemasite omedetou.",
+					"width": 1600,
+					"height": 1200
+				}
+			]
+		},
+		"went-into-the-tea-shop-with-the": {
+			"title": "Went into the tea shop with the card in my pocket and came out with 200 g of roasted tea. Card still in pocket.",
+			"kind": "memo",
+			"folder": "diary",
+			"date": "2026-12-26"
+		},
+		"snow-finally": {
+			"title": "Snow, finally",
+			"kind": "article",
+			"folder": "diary",
+			"date": "2026-12-27"
+		},
+		"left-hand-cold-right-hand-smug": {
+			"title": "Left hand cold. Right hand smug.",
+			"kind": "memo",
+			"folder": "diary",
+			"date": "2026-12-27"
+		},
+		"gave-her-the-card-she-read-it": {
+			"title": "Gave her the card. She read it out loud, all of it, slowly, and then corrected one letter.",
+			"kind": "memo",
+			"folder": "diary",
+			"date": "2026-12-28"
+		},
+		"a-staircase-made-of-drawers-every-step": {
+			"title": "A staircase made of drawers. Every step I took, one slid open. They were full of spoons.",
+			"kind": "memo",
+			"folder": "dreams",
+			"date": "2026-10-04"
+		},
+		"the-exam-again-but-this-time-i": {
+			"title": "The exam again, but this time I was the desk.",
+			"kind": "memo",
+			"folder": "dreams",
+			"date": "2026-10-11"
+		},
+		"the-hotel-with-one-room": {
+			"title": "The hotel with one room",
+			"kind": "article",
+			"folder": "dreams",
+			"date": "2026-10-23"
+		},
+		"teeth-ordinary-teeth-one-nothing-to-report": {
+			"title": "Teeth. Ordinary teeth one, nothing to report.",
+			"kind": "memo",
+			"folder": "dreams",
+			"date": "2026-11-02"
+		},
+		"grandfather-was-driving-a-bus-and-wouldnt": {
+			"title": "Grandfather was driving a bus and wouldn’t take my money. He looked well.",
+			"kind": "memo",
+			"folder": "dreams",
+			"date": "2026-11-09"
+		},
+		"the-big-press-was-printing-blank-pages": {
+			"title": "The big press was printing blank pages and we were all so proud.",
+			"kind": "memo",
+			"folder": "dreams",
+			"date": "2026-11-21"
+		},
+		"a-lake-indoors": {
+			"title": "A lake indoors",
+			"kind": "article",
+			"folder": "dreams",
+			"date": "2026-11-30"
+		},
+		"a-horse-on-the-telephone-mostly-breathing": {
+			"title": "A horse on the telephone. Mostly breathing. I knew which horse.",
+			"kind": "memo",
+			"folder": "dreams",
+			"date": "2026-12-06"
+		},
+		"the-whale-was-late-and-wed-all": {
+			"title": "The whale was late and we’d all been waiting on chairs. Page 41 was a door.",
+			"kind": "memo",
+			"folder": "dreams",
+			"date": "2026-12-12"
+		},
+		"a-new-colour-i-remember-being-told": {
+			"title": "A new colour. I remember being told not to write it down.",
+			"kind": "memo",
+			"folder": "dreams",
+			"date": "2026-12-18"
+		},
+		"someone-rang-the-bell-all-night-to": {
+			"title": "Someone rang the bell all night to ask whether I was asleep. I kept saying yes.",
+			"kind": "memo",
+			"folder": "dreams",
+			"date": "2026-12-26"
+		},
+		"the-glove-came-back": {
+			"title": "The glove came back",
+			"kind": "article",
+			"folder": "dreams",
+			"date": "2026-12-28"
+		},
+		"four-days-in-niigata": {
+			"title": "Four days in Niigata",
+			"kind": "article",
+			"folder": "long-ones",
+			"pictures": [
+				{
+					"file": "four-days-in-niigata",
+					"alt": "A snowy bridge with a red and white tower behind it.",
+					"width": 1600,
+					"height": 1200
+				},
+				{
+					"file": "four-days-in-niigata-2",
+					"alt": "A row of whole salmon hanging outside a shop.",
+					"width": 1600,
+					"height": 1200
+				},
+				{
+					"file": "four-days-in-niigata-3",
+					"alt": "A stone bridge at night, its lamps reflected in the river.",
+					"width": 1600,
+					"height": 1200
+				}
+			]
+		},
+		"how-to-lose-one-glove": {
+			"title": "How to lose one glove",
+			"kind": "article",
+			"folder": "long-ones"
+		},
+		"reasons-i-havent-finished-moby-dick": {
+			"title": "Reasons I haven’t finished Moby-Dick",
+			"kind": "article",
+			"folder": "long-ones"
+		},
+		"millions-of-different-whites": {
+			"title": "Millions of different whites",
+			"kind": "article",
+			"folder": "long-ones",
+			"pictures": [
+				{
+					"file": "millions-of-different-whites",
+					"alt": "A wall of white paper samples on hooks, each with a small label.",
+					"width": 1200,
+					"height": 1600
+				}
+			]
+		},
+		"the-freezer": {
+			"title": "The freezer",
+			"kind": "article",
+			"folder": "long-ones"
+		},
+		"horses-fighting-or-not": {
+			"title": "Horses, fighting or not",
+			"kind": "article",
+			"folder": "long-ones",
+			"pictures": [
+				{
+					"file": "horses-fighting-or-not",
+					"alt": "Two horses standing head to head in a dusty field.",
+					"width": 1200,
+					"height": 1600
+				},
+				{
+					"file": "horses-fighting-or-not-2",
+					"alt": "Round white tents on a dark plain after sunset.",
+					"width": 1600,
+					"height": 1200
+				}
+			]
+		},
+		"the-best-bathroom-in-the-world": {
+			"title": "The best bathroom in the world",
+			"kind": "article",
+			"folder": "long-ones",
+			"pictures": [
+				{
+					"file": "the-best-bathroom-in-the-world",
+					"alt": "The way in to an airport bathroom, with two water fountains at different heights.",
+					"width": 1200,
+					"height": 1600
+				}
+			]
+		},
+		"the-flat-before-this-one": {
+			"title": "The flat before this one",
+			"kind": "article",
+			"folder": "long-ones"
+		},
+		"a-corridor-with-a-bookshop-in-it": {
+			"title": "A corridor with a bookshop in it",
+			"kind": "photo",
+			"folder": "niigata",
+			"location": [
+				37.923,
+				139.05327
+			],
+			"pictures": [
+				{
+					"file": "a-corridor-with-a-bookshop-in-it",
+					"alt": "A long, empty brick corridor with a lit bookshop on one side.",
+					"width": 1600,
+					"height": 1200
+				}
+			]
+		},
+		"big-letters": {
+			"title": "Big letters",
+			"kind": "photo",
+			"folder": "niigata",
+			"location": [
+				37.9141,
+				139.05989
+			],
+			"pictures": [
+				{
+					"file": "big-letters",
+					"alt": "Large white letters spelling Niigata at a wet crossing.",
+					"width": 1600,
+					"height": 1200
+				}
+			]
+		},
+		"fishes": {
+			"title": "Fishes",
+			"kind": "photo",
+			"folder": "niigata",
+			"location": [
+				37.91922,
+				139.04563
+			],
+			"pictures": [
+				{
+					"file": "fishes",
+					"alt": "A row of whole salmon hanging outside a shop, each with a price tag.",
+					"width": 1600,
+					"height": 1200
+				}
+			]
+		},
+		"from-the-station-wet": {
+			"title": "From the station, wet",
+			"kind": "photo",
+			"folder": "niigata",
+			"location": [
+				37.91365,
+				139.06249
+			],
+			"pictures": [
+				{
+					"file": "from-the-station-wet",
+					"alt": "A street at night with neon signs reflected on wet ground.",
+					"width": 1200,
+					"height": 1600
+				}
+			]
+		},
+		"furumachi-dec-27": {
+			"title": "Furumachi, Dec 27",
+			"kind": "voice",
+			"folder": "niigata",
+			"location": [
+				37.92365,
+				139.0439
+			],
+			"sound": {
+				"seconds": 14,
+				"peaks": [
+					0.04,
+					0.98,
+					0.99,
+					0.96,
+					0.99,
+					0.98,
+					0.99,
+					1.0,
+					0.98,
+					0.99,
+					0.98,
+					0.98,
+					0.98,
+					0.98,
+					0.99,
+					0.98,
+					0.98,
+					1.0,
+					0.96,
+					1.0,
+					0.99,
+					0.98,
+					0.98,
+					0.98,
+					0.98,
+					0.99,
+					0.97,
+					0.98,
+					0.99,
+					0.98,
+					0.99,
+					0.98,
+					0.99,
+					0.98,
+					0.99,
+					0.99,
+					1.0,
+					0.98,
+					0.98,
+					0.98,
+					0.98,
+					0.97,
+					0.98,
+					0.99,
+					0.98,
+					0.99,
+					0.98,
+					0.98,
+					0.04,
+					0.04,
+					0.05,
+					0.04,
+					0.04,
+					0.04,
+					0.04,
+					0.04
+				]
+			}
+		},
+		"it-snows-on-the-diagonal": {
+			"title": "It snows on the diagonal",
+			"kind": "photo",
+			"folder": "niigata",
+			"location": [
+				37.92009,
+				139.04834
+			],
+			"pictures": [
+				{
+					"file": "it-snows-on-the-diagonal",
+					"alt": "Small flakes of snow against a tall dark building.",
+					"width": 1200,
+					"height": 1600
+				}
+			]
+		},
+		"one-cloud": {
+			"title": "One cloud",
+			"kind": "photo",
+			"folder": "niigata",
+			"location": [
+				37.91337,
+				139.05849
+			],
+			"pictures": [
+				{
+					"file": "one-cloud",
+					"alt": "One bright cloud at the end of a side street.",
+					"width": 1200,
+					"height": 1600
+				}
+			]
+		},
+		"public-library-sleet": {
+			"title": "Public library, sleet",
+			"kind": "photo",
+			"folder": "niigata",
+			"location": [
+				37.91568,
+				139.06844
+			],
+			"pictures": [
+				{
+					"file": "public-library-sleet",
+					"alt": "A low library building in the sleet, with four warning signs in front.",
+					"width": 1600,
+					"height": 1200
+				}
+			]
+		},
+		"ramen-second-night": {
+			"title": "Ramen, second night",
+			"kind": "photo",
+			"folder": "niigata",
+			"location": [
+				37.91436,
+				139.06074
+			],
+			"pictures": [
+				{
+					"file": "ramen-second-night",
+					"alt": "A bowl of ramen with pork, egg and seaweed.",
+					"width": 1600,
+					"height": 1200
+				}
+			]
+		},
+		"red-and-white-tower": {
+			"title": "Red and white tower",
+			"kind": "photo",
+			"folder": "niigata",
+			"location": [
+				37.91785,
+				139.05516
+			],
+			"pictures": [
+				{
+					"file": "red-and-white-tower",
+					"alt": "A red and white tower behind a snowy bridge.",
+					"width": 1600,
+					"height": 1200
+				}
+			]
+		},
+		"slippery": {
+			"title": "Slippery",
+			"kind": "photo",
+			"folder": "niigata",
+			"location": [
+				37.91706,
+				139.0664
+			],
+			"pictures": [
+				{
+					"file": "slippery",
+					"alt": "Footprints in brown slush.",
+					"width": 1200,
+					"height": 1600
+				}
+			]
+		},
+		"snowman": {
+			"title": "Snowman",
+			"kind": "photo",
+			"folder": "niigata",
+			"location": [
+				37.92231,
+				139.0541
+			],
+			"pictures": [
+				{
+					"file": "snowman",
+					"alt": "A small snowman on stone steps at night, with one eyebrow.",
+					"width": 1200,
+					"height": 1600
+				}
+			]
+		},
+		"spaghetti-floral-plate": {
+			"title": "Spaghetti, floral plate",
+			"kind": "photo",
+			"folder": "niigata",
+			"location": [
+				37.92221,
+				139.04545
+			],
+			"pictures": [
+				{
+					"file": "spaghetti-floral-plate",
+					"alt": "Spaghetti in tomato sauce on a plate with a floral edge.",
+					"width": 1200,
+					"height": 1600
+				}
+			]
+		},
+		"taiyaki": {
+			"title": "Taiyaki",
+			"kind": "photo",
+			"folder": "niigata",
+			"location": [
+				37.91617,
+				139.06109
+			],
+			"pictures": [
+				{
+					"file": "taiyaki",
+					"alt": "A fish-shaped cake held up in a grey woollen glove.",
+					"width": 1200,
+					"height": 1600
+				}
+			]
+		},
+		"tare-katsudon": {
+			"title": "Tare katsudon",
+			"kind": "photo",
+			"folder": "niigata",
+			"location": [
+				37.90784,
+				139.06438
+			],
+			"pictures": [
+				{
+					"file": "tare-katsudon",
+					"alt": "Thin pork cutlets over a bowl of rice, with miso soup.",
+					"width": 1600,
+					"height": 1200
+				}
+			]
+		},
+		"the-arcade-before-closing": {
+			"title": "The arcade, before closing",
+			"kind": "photo",
+			"folder": "niigata",
+			"location": [
+				37.92401,
+				139.04586
+			],
+			"pictures": [
+				{
+					"file": "the-arcade-before-closing",
+					"alt": "A wide shopping arcade with a glass roof and warm lights.",
+					"width": 1200,
+					"height": 1600
+				}
+			]
+		},
+		"the-river-three-times": {
+			"title": "The river, three times",
+			"kind": "photo",
+			"folder": "niigata",
+			"location": [
+				37.91819,
+				139.05507
+			],
+			"pictures": [
+				{
+					"file": "the-river-three-times",
+					"alt": "A wide river in the morning, with snow on the bank.",
+					"width": 1600,
+					"height": 1200
+				},
+				{
+					"file": "the-river-three-times-2",
+					"alt": "The same river under a bright sun.",
+					"width": 1600,
+					"height": 1200
+				},
+				{
+					"file": "the-river-three-times-3",
+					"alt": "The same river at night, with a lit stone bridge.",
+					"width": 1600,
+					"height": 1200
+				}
+			]
+		},
+		"the-tea-shop": {
+			"title": "The tea shop",
+			"kind": "photo",
+			"folder": "niigata",
+			"location": [
+				37.92091,
+				139.06747
+			],
+			"pictures": [
+				{
+					"file": "the-tea-shop",
+					"alt": "An old tea shop with a stove and kettle in the middle of the floor.",
+					"width": 1600,
+					"height": 1200
+				}
+			]
+		},
+		"looked-here-for-the-glove-railings-both": {
+			"title": "Looked here for the glove. Railings, both benches, under the bench.",
+			"kind": "memo",
+			"folder": "niigata",
+			"location": [
+				37.9211,
+				139.05245
+			]
+		},
+		"heated-bench-at-the-bus-stop-heated": {
+			"title": "Heated bench at the bus stop. HEATED. Missed one bus on purpose.",
+			"kind": "memo",
+			"folder": "niigata",
+			"location": [
+				37.9156,
+				139.0642
+			]
+		},
+		"a-shop-that-only-sells-the-backs": {
+			"title": "A shop that only sells the backs of things",
+			"kind": "voice",
+			"folder": "thoughts",
+			"at": [
+				300.0,
+				240.0
+			],
+			"sound": {
+				"seconds": 21,
+				"peaks": [
+					0.74,
+					0.86,
+					0.78,
+					0.99,
+					0.55,
+					0.04,
+					0.04,
+					0.85,
+					1.0,
+					0.59,
+					0.43,
+					0.95,
+					0.92,
+					0.68,
+					0.04,
+					0.16,
+					0.95,
+					0.95,
+					0.96,
+					0.04,
+					0.95,
+					0.95,
+					0.82,
+					0.04,
+					0.62,
+					1.0,
+					0.98,
+					0.97,
+					0.45,
+					0.38,
+					0.04,
+					0.52,
+					0.96,
+					0.95,
+					0.96,
+					0.8,
+					0.04,
+					0.04,
+					0.73,
+					0.95,
+					0.91,
+					0.97,
+					0.24,
+					0.04,
+					0.91,
+					0.58,
+					0.85,
+					0.95,
+					0.95,
+					0.64,
+					0.77,
+					0.91,
+					0.87,
+					0.34,
+					0.04,
+					0.04
+				]
+			}
+		},
+		"desire-paths": {
+			"title": "Desire paths",
+			"kind": "link",
+			"folder": "thoughts",
+			"at": [
+				320.0,
+				400.0
+			],
+			"link": {
+				"url": "https://en.wikipedia.org/wiki/Desire_path",
+				"site": "Wikipedia"
+			},
+			"pictures": [
+				{
+					"file": "desire-paths",
+					"alt": "Footprints in brown slush.",
+					"width": 1200,
+					"height": 1600
+				}
+			]
+		},
+		"eigengrau": {
+			"title": "Eigengrau",
+			"kind": "link",
+			"folder": "thoughts",
+			"at": [
+				500.0,
+				320.0
+			],
+			"link": {
+				"url": "https://en.wikipedia.org/wiki/Eigengrau",
+				"site": "Wikipedia"
+			},
+			"pictures": [
+				{
+					"file": "eigengrau",
+					"alt": "A plain, very dark grey.",
+					"width": 1200,
+					"height": 900
+				}
+			]
+		},
+		"how-to-get-to-the-tea-shop": {
+			"title": "How to get to the tea shop",
+			"kind": "sketch",
+			"folder": "thoughts",
+			"at": [
+				300.0,
+				600.0
+			],
+			"pictures": [
+				{
+					"file": "how-to-get-to-the-tea-shop",
+					"alt": "A drawn map from me, over the river, past a snowman and a salmon, to the tea.",
+					"width": 1600,
+					"height": 1363
+				}
+			]
+		},
+		"nine-whites": {
+			"title": "Nine whites",
+			"kind": "sketch",
+			"folder": "thoughts",
+			"at": [
+				100.0,
+				180.0
+			],
+			"pictures": [
+				{
+					"file": "nine-whites",
+					"alt": "A drawing of nine empty boxes named snow, rice, milk, tooth, fridge, fog, egg, salt and, crossed out, wrong.",
+					"width": 1340,
+					"height": 1264
+				}
+			]
+		},
+		"rain-bedroom-window": {
+			"title": "Rain, bedroom window",
+			"kind": "voice",
+			"folder": "thoughts",
+			"at": [
+				-80.0,
+				480.0
+			],
+			"sound": {
+				"seconds": 24,
+				"peaks": [
+					0.65,
+					0.67,
+					0.69,
+					0.92,
+					0.74,
+					0.48,
+					0.74,
+					0.56,
+					0.74,
+					0.84,
+					0.58,
+					0.47,
+					0.56,
+					0.52,
+					0.77,
+					0.59,
+					0.9,
+					0.53,
+					0.53,
+					0.66,
+					0.78,
+					0.89,
+					0.69,
+					0.76,
+					0.76,
+					0.26,
+					0.25,
+					0.68,
+					0.78,
+					0.81,
+					0.83,
+					0.94,
+					0.64,
+					0.46,
+					0.84,
+					1.0,
+					0.79,
+					0.66,
+					0.77,
+					0.95,
+					0.76,
+					0.83,
+					0.62,
+					0.14,
+					0.77,
+					0.87,
+					0.55,
+					0.74,
+					0.62,
+					0.48,
+					0.89,
+					0.42,
+					0.64,
+					0.84,
+					0.88,
+					0.65
+				]
+			}
+		},
+		"whale": {
+			"title": "Whale",
+			"kind": "sketch",
+			"folder": "thoughts",
+			"at": [
+				120.0,
+				380.0
+			],
+			"pictures": [
+				{
+					"file": "whale",
+					"alt": "A drawing of a whale and a small boat, with the words: from memory, i have not met it yet.",
+					"width": 1600,
+					"height": 1115
+				}
+			]
+		},
+		"my-handwriting-is-only-nice-when-im": {
+			"title": "My handwriting is only nice when I’m writing something I don’t mean",
+			"kind": "memo",
+			"folder": "thoughts",
+			"at": [
+				480.0,
+				500.0
+			]
+		},
+		"if-youre-ten-minutes-early-for-everything": {
+			"title": "If you’re ten minutes early for everything that’s a whole week a year of standing outside",
+			"kind": "memo",
+			"folder": "thoughts",
+			"at": [
+				-80.0,
+				360.0
+			]
+		},
+		"nobody-has-ever-looked-good-in-a": {
+			"title": "Nobody has ever looked good in a lift mirror",
+			"kind": "memo",
+			"folder": "thoughts",
+			"at": [
+				100.0,
+				560.0
+			]
+		},
+		"on-old-maps-they-drew-a-whale": {
+			"title": "On old maps they drew a whale where they didn’t know. I’d like to be allowed that at work",
+			"kind": "memo",
+			"folder": "thoughts",
+			"at": [
+				320.0,
+				0.0
+			]
+		},
+		"theres-a-kind-of-quiet-that-is": {
+			"title": "There’s a kind of quiet that is just the fridge being off",
+			"kind": "memo",
+			"folder": "thoughts",
+			"at": [
+				200.0,
+				500.0
+			]
+		},
+		"fresh-ream-first-sheet-warm-a-bit": {
+			"title": "Fresh ream, first sheet. Warm, a bit like bread, a bit like nothing",
+			"kind": "memo",
+			"folder": "thoughts",
+			"at": [
+				80.0,
+				640.0
+			]
+		},
+		"i-say-sorry-to-doors": {
+			"title": "I say sorry to doors",
+			"kind": "memo",
+			"folder": "thoughts",
+			"at": [
+				300.0,
+				140.0
+			]
+		},
+		"thursday-is-the-widest-day": {
+			"title": "Thursday is the widest day",
+			"kind": "memo",
+			"folder": "thoughts",
+			"at": [
+				100.0,
+				280.0
+			]
+		},
+		"all-umbrellas-are-the-same-four-umbrellas": {
+			"title": "All umbrellas are the same four umbrellas going round",
+			"kind": "memo",
+			"folder": "thoughts",
+			"at": [
+				340.0,
+				720.0
+			]
+		},
+		"do-coats-know-which-season-it-is": {
+			"title": "Do coats know which season it is",
+			"kind": "memo",
+			"folder": "thoughts",
+			"at": [
+				200.0,
+				80.0
+			]
+		}
+	}
+}

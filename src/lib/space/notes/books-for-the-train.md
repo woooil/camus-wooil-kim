@@ -1,0 +1,4 @@
+- [x] Moby-Dick (again)
+- [x] The short Sōseki
+- [ ] Something with a plot
+- [ ] Crossword, the easy one
